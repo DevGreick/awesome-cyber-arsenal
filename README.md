@@ -29,6 +29,7 @@ Curated by [DevGreick](https://github.com/DevGreick)
   - [SIEM & Log Management](#siem--log-management)
   - [EDR & XDR](#edr--xdr)
   - [Firewall & Network Security](#firewall--network-security)
+  - [Deception & Honeypots](#deception--honeypots)
   - [Incident Response](#incident-response)
   - [Forensics](#forensics)
   - [Hardening](#hardening)
@@ -189,6 +190,16 @@ Curated by [DevGreick](https://github.com/DevGreick)
 | [Snort](https://www.snort.org/) | Open source intrusion prevention system | 🟢 🆓 | [GitHub](https://github.com/snort3/snort3) |
 | [Suricata](https://suricata.io/) | High performance network IDS, IPS, and security monitoring | 🟢 ⭐ 🆓 | [GitHub](https://github.com/OISF/suricata) |
 | [Zeek](https://zeek.org/) | Powerful network analysis framework | 🟢 🆓 | [GitHub](https://github.com/zeek/zeek) |
+
+### Deception & Honeypots
+
+| Name | Description | Maturity | Link |
+|------|-------------|----------|------|
+| [Canarytokens](https://canarytokens.org/) | Free tripwire tokens (URLs, documents, AWS keys) that alert when an attacker touches them | 🟢 🆓 | [GitHub](https://github.com/thinkst/canarytokens) |
+| [Cowrie](https://cowrie.org/) | SSH and Telnet honeypot that logs brute force attempts and shell interaction | 🟢 🆓 | [GitHub](https://github.com/cowrie/cowrie) |
+| [OpenCanary](https://github.com/thinkst/opencanary) | Lightweight multi-protocol honeypot daemon that alerts when its services are touched | 🟢 🆓 | [GitHub](https://github.com/thinkst/opencanary) |
+| [T-Pot](https://github.com/telekom-security/tpotce) | All in one multi honeypot platform with Elastic dashboards for attack visualization | 🟢 🆓 | [GitHub](https://github.com/telekom-security/tpotce) |
+| [WebDecoy](https://webdecoy.com/product/endpoints/) | Hosted API endpoint decoys that record requests to unused paths for investigation | 🟡 💎 | [Website](https://webdecoy.com/) |
 
 ### Incident Response
 
