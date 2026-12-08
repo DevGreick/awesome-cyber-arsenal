@@ -197,6 +197,7 @@ Curated by [DevGreick](https://github.com/DevGreick)
 |------|-------------|----------|------|
 | [Canarytokens](https://canarytokens.org/) | Free tripwire tokens (URLs, documents, AWS keys) that alert when an attacker touches them | 🟢 🆓 | [GitHub](https://github.com/thinkst/canarytokens) |
 | [Cowrie](https://cowrie.org/) | SSH and Telnet honeypot that logs brute force attempts and shell interaction | 🟢 🆓 | [GitHub](https://github.com/cowrie/cowrie) |
+| [Lure](https://silentmesh.me/lure/) | Self-hosted credential honeytokens that alert when a planted credential is used. | 🟡 🆓 | [GitHub](https://github.com/SilentMesh-Systems/Lure) |
 | [OpenCanary](https://github.com/thinkst/opencanary) | Lightweight multi-protocol honeypot daemon that alerts when its services are touched | 🟢 🆓 | [GitHub](https://github.com/thinkst/opencanary) |
 | [T-Pot](https://github.com/telekom-security/tpotce) | All in one multi honeypot platform with Elastic dashboards for attack visualization | 🟢 🆓 | [GitHub](https://github.com/telekom-security/tpotce) |
 | [WebDecoy](https://webdecoy.com/product/endpoints/) | Hosted API endpoint decoys that record requests to unused paths for investigation | 🟡 💎 | [Website](https://webdecoy.com/) |
